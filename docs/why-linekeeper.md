@@ -42,7 +42,7 @@ A comparison of LK Up with MaintainX, UpKeep, Limble and Fiix, including where L
 - LK On is a preorder; the first batch ships within 8 weeks of order.
 - HMI import reads FactoryTalk View and CSV exports only. View Designer, Optix, TIA Portal / WinCC and Weintek are not read yet.
 - LK On can't read the program out of the controller; it works from the `.L5X` a person exports.
-- LK Up runs on one PC that must stay on. A Linux server is in preparation.
+- LK Up runs on one PC that must stay on. A Linux server is in preparation (source public, packages with the next release).
 - No third-party security audit yet.
 - A small company: support comes from the people who build the products, which is fast but not a 24/7 call center.
 

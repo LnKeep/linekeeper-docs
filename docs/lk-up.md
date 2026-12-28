@@ -24,7 +24,7 @@ LK Up records maintenance work. It controls nothing on the machine.
 | iPhone, iPad | [LineKeeper Up on the App Store](https://apps.apple.com/us/app/linekeeper-up/id6815968506) |
 | Android | [LineKeeper Up on Google Play](https://play.google.com/store/apps/details?id=net.linekeeper.up), or the web app added to the home screen |
 | Any browser | The web app at `https://<server>:8420` |
-| Linux (server) | In preparation |
+| Linux (server) | In preparation. The source is on [GitHub](https://github.com/LnKeep/lk-up#linux-packages); the packages come with the next release. |
 
 Installation: see [Getting started](getting-started.md#install-lk-up-for-the-plant).
 
@@ -162,5 +162,5 @@ The server makes no update call. New versions appear on [lnkeep.tech/up](https:/
 
 ## Planned
 
-- Linux server (in preparation).
+- Linux server (in preparation; source public, packages with the next release).
 - An optional online LK Up server hosted by LineKeeper. Not decided yet: end-to-end encryption and key custody, the host and its country, the terms. They will be written on the [security page](https://lnkeep.tech/security.html#online) before any customer's data goes there.
