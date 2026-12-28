@@ -56,8 +56,9 @@ LK Up is one program per plant. Pick a computer that stays on:
 
 - **Mac:** macOS 14 or later, Apple silicon or Intel.
 - **Windows:** Windows 10 or 11 (64-bit) or Windows Server 2016 or later, with an administrator account for the installation.
+- **Linux:** Debian 12 or Ubuntu 22.04 or later, 64-bit Intel or AMD, with an account that can use `sudo`.
 
-Download both from [lnkeep.tech/up](https://lnkeep.tech/up#download). The version, date and SHA-256 checksum are next to each button.
+Download it from [lnkeep.tech/up](https://lnkeep.tech/up#download). The version, date and SHA-256 checksum are next to each button.
 
 ### Mac
 
@@ -71,7 +72,13 @@ Download both from [lnkeep.tech/up](https://lnkeep.tech/up#download). The versio
 2. The installer sets up the server as a Windows service, opens port 8420 in the firewall, trusts the plant certificate in this PC's browsers and installs the **LineKeeper Up Assistant** (a tray lamp).
 3. The Finish page shows the first administrator invite code; the Assistant signs in with it and opens Setup.
 
-### The eight setup steps (Mac and Windows)
+### Linux
+
+1. Download the server package and, for a PC with a desktop, the Assistant package. In the folder with the files run `sudo apt install ./lkup-server_<version>_amd64.deb ./lkup-assistant_<version>_amd64.deb`.
+2. The install sets up the server as the systemd service `lkup`, opens port 8420 when ufw or firewalld is active, trusts the plant certificate on this PC and prints the first administrator invite code.
+3. Open the **LineKeeper Up Assistant** and press **Read the first invite**; it signs in and opens Setup. Without a desktop, run `sudo lkup setup` in a terminal: the same eight steps.
+
+### The eight setup steps (Mac, Windows and Linux)
 
 1. **Server** is running.
 2. **Certificate** trusted in this computer's browsers.
@@ -80,7 +87,7 @@ Download both from [lnkeep.tech/up](https://lnkeep.tech/up#download). The versio
 5. **People:** a manager and a technician, each with an invite code.
 6. **Phone:** scan the invite QR with the LineKeeper Up app.
 7. **First task:** a work order for the technician. When they start it and mark it done on the phone, the whole path works.
-8. **Backup:** a first backup (and, on Windows, a folder for automatic copies).
+8. **Backup:** a first backup (and, on Windows and Linux, a folder for automatic copies).
 
 About half an hour from the download. Then import machines and parts from a spreadsheet and print QR labels.
 

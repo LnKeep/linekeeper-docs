@@ -12,7 +12,9 @@ Status words used across these docs:
 | Product | Version | Date |
 |---|---|---|
 | LK On | 1.50.1 | 23 November 2026 |
-| LK Up (Mac, Windows) | 0.23.1 | 22 November 2026 |
+| LK Up (Mac) | 0.24.0 | 27 December 2026 |
+| LK Up (Windows) | 0.23.1 | 22 November 2026 |
+| LK Up (Linux) | 0.24.0 | 27 December 2026 |
 | LK Up (iPhone, iPad) | 0.23.1 | 24 November 2026 |
 | LK Up (Android) | 0.23.1 | 23 November 2026 |
 | LK Go | See the App Store / Google Play | |
@@ -30,7 +32,6 @@ Status words used across these docs:
 
 ## Planned / in development
 
-- **LK Up Linux server.** In preparation. The source is public in [lk-up](https://github.com/LnKeep/lk-up#linux-packages); the packages come with the next release.
 - **Optional online LK Up server**, hosted by LineKeeper: an off-site copy, the main server for a plant with no PC, or a way to try before installing. Encryption, key custody, host and terms are not decided; they will be published on the [security page](https://lnkeep.tech/security.html#online) before any customer data goes there.
 - **An optional online server with AI and advanced analytics.** In development. Nothing on the plant network will depend on it.
 - **A remote programmer's own VPN session to the PLC through LK On**, with the operator's consent or the physical key. Does not exist yet.

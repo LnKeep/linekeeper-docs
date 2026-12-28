@@ -107,7 +107,7 @@ Broadcast and multicast discovery stop at a router. When a machine sits behind i
 
 ### LK Up on the network
 
-- The server listens on `https://<server-address>:8420`. The address is in the Mac app's menu, the Windows Assistant, and *Settings → Server* in the web app.
+- The server listens on `https://<server-address>:8420`. The address is in the Mac app's menu, the Assistant on Windows and Linux, and *Settings → Server* in the web app.
 - Phones trust the server by scanning the plant QR, or by installing its certificate from the trust page (`/trust`).
-- The Windows installer opens port 8420 in Windows Firewall.
+- The Windows installer opens port 8420 in Windows Firewall. The Linux install opens it when ufw or firewalld is active.
 - If the port is taken on a Mac, the menu offers *Change port*.

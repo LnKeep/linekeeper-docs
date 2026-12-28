@@ -1,6 +1,6 @@
 # LK Up (LineKeeper Up)
 
-Free maintenance management software (CMMS). One program runs on the plant's own Mac or Windows PC (the server). Technicians and everyone else use it from a phone or a browser on the plant network, offline where the Wi-Fi ends, and it syncs later.
+Free maintenance management software (CMMS). One program runs on the plant's own Mac, Windows or Linux PC (the server). Technicians and everyone else use it from a phone or a browser on the plant network, offline where the Wi-Fi ends, and it syncs later.
 
 LK Up records maintenance work. It controls nothing on the machine.
 
@@ -9,7 +9,7 @@ LK Up records maintenance work. It controls nothing on the machine.
 - Twelve how-to videos: [lnkeep.tech/up#videos](https://lnkeep.tech/up#videos)
 - Source code (Apache 2.0): [github.com/LnKeep/lk-up](https://github.com/LnKeep/lk-up)
 
-**Status:** released. Current version 0.23.1 (22 November 2026).
+**Status:** released. Current versions: Mac and Linux 0.24.0 (27 December 2026), Windows 0.23.1 (22 November 2026).
 
 **Price:** free for every person in the plant, with no limit on people, machines or history. Never priced per seat. There is no paid plan; if anything paid is ever added it will be optional and flat per plant, and what is free today stays free.
 
@@ -24,7 +24,7 @@ LK Up records maintenance work. It controls nothing on the machine.
 | iPhone, iPad | [LineKeeper Up on the App Store](https://apps.apple.com/us/app/linekeeper-up/id6815968506) |
 | Android | [LineKeeper Up on Google Play](https://play.google.com/store/apps/details?id=net.linekeeper.up), or the web app added to the home screen |
 | Any browser | The web app at `https://<server>:8420` |
-| Linux (server) | In preparation. The source is on [GitHub](https://github.com/LnKeep/lk-up#linux-packages); the packages come with the next release. |
+| Linux (server) | Debian 12 or Ubuntu 22.04 or later, 64-bit Intel or AMD. A package installs the server as a systemd service; a second one adds the LineKeeper Up Assistant for a PC with a desktop. An archive with an install script serves other distributions with systemd. The packages are not signed; compare the SHA-256. |
 
 Installation: see [Getting started](getting-started.md#install-lk-up-for-the-plant).
 
@@ -146,7 +146,7 @@ A snapshot every night at 02:00 (newest fourteen kept), one more on demand, copi
 
 ## Updates
 
-The server makes no update call. New versions appear on [lnkeep.tech/up](https://lnkeep.tech/up) with the date and SHA-256. Mac: replace the app. Windows: run the newer installer. Data, certificate and every phone's trust are kept.
+The server makes no update call. New versions appear on [lnkeep.tech/up](https://lnkeep.tech/up) with the date and SHA-256. Mac: replace the app. Windows: run the newer installer. Linux: install the newer package over the old one. Data, certificate and every phone's trust are kept.
 
 ---
 
@@ -162,5 +162,4 @@ The server makes no update call. New versions appear on [lnkeep.tech/up](https:/
 
 ## Planned
 
-- Linux server (in preparation; source public, packages with the next release).
 - An optional online LK Up server hosted by LineKeeper. Not decided yet: end-to-end encryption and key custody, the host and its country, the terms. They will be written on the [security page](https://lnkeep.tech/security.html#online) before any customer's data goes there.

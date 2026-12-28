@@ -81,7 +81,7 @@ LK Go copies panels and dashboards onto the device in two taps, and back.
 It was built by a maintenance team that wanted work orders, a parts room and honest downtime numbers without a per-seat bill. Everything is free for every person in the plant. There is no paid plan today.
 
 **Which computer do I need?**
-Any Mac (macOS 14 or later) or Windows 10/11 PC on the plant network that stays on. No database server and no separate software.
+Any Mac (macOS 14 or later), Windows 10/11 PC or PC with Debian 12 or Ubuntu 22.04 or later, on the plant network, that stays on. No database server and no separate software.
 
 **How long does setup take?**
 A few minutes to install, then eight setup steps. A plant that imports its machine list from a spreadsheet is usually working within half an hour.

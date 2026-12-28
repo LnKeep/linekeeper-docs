@@ -40,7 +40,7 @@ No product opens a port to the internet, and there is no vendor access.
 ## Updates and signing
 
 - **LK On:** Ed25519-signed release manifest, SHA-256 checked, automatic rollback after three failed starts. Nothing updates itself. Signed release files are published in the public repository [zritel17/linekeeper-dist](https://github.com/zritel17/linekeeper-dist).
-- **LK Up:** no update call. Versions are published on the site with SHA-256. The Mac app is notarized by Apple; the Windows installer and the programs inside it are code-signed by LineKeeper LLC.
+- **LK Up:** no update call. Versions are published on the site with SHA-256. The Mac app is notarized by Apple; the Windows installer and the programs inside it are code-signed by LineKeeper LLC; the Linux packages are not signed.
 - **LK Go** and the LK Up phone apps come through the App Store and Google Play.
 
 ## Where data lives

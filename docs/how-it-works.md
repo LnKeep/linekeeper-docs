@@ -20,7 +20,7 @@ From these it works out what is wrong and says it in plain words to the operator
 | Part | Where it runs | Talks to |
 |---|---|---|
 | LK On | On the device (quad-core ARM, 8 GB RAM, 32 GB eMMC), mounted on or near the machine | The PLC, drives and its own sensors; browsers and LK Go on the plant network; LK Up (optional) |
-| LK Up | One program (the server) on a plant Mac or Windows PC | Phones, tablets and browsers on the plant network; LK On devices (optional) |
+| LK Up | One program (the server) on a plant Mac, Windows or Linux PC | Phones, tablets and browsers on the plant network; LK On devices (optional) |
 | LK Go | The phone or tablet | The PLC directly; LK On devices (optional) |
 
 Nothing depends on a LineKeeper server or a cloud account.

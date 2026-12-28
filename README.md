@@ -19,7 +19,7 @@ Website: [lnkeep.tech](https://lnkeep.tech) (the old domain linekeeper.net redir
 | Product | What it is | Runs on | Price | Status |
 |---|---|---|---|---|
 | **LK On** (LineKeeper On) | A 7″ or 10″ industrial touchscreen on the machine network. Reads the controller, records history, works as the operator panel or stands in for a dead one, and explains stops in plain words. | The device itself | 7″ $900, 10″ $1,200, one-time | Preorder. Operator panel, live ladder, history, dashboards and alarms are released. Diagnostics ("the supervisor") are beta. |
-| **LK Up** (LineKeeper Up) | Free maintenance software (CMMS): work orders, preventive maintenance, assets, spare parts, purchasing, requests by QR code, downtime and reliability reports. | Your own Mac or Windows PC (server), plus iPhone, Android and browser apps | Free, no per-seat pricing | Released |
+| **LK Up** (LineKeeper Up) | Free maintenance software (CMMS): work orders, preventive maintenance, assets, spare parts, purchasing, requests by QR code, downtime and reliability reports. | Your own Mac, Windows or Linux PC (server), plus iPhone, Android and browser apps | Free, no per-seat pricing | Released |
 | **LK Go** (LineKeeper Go) | Free phone and tablet app that talks straight to the PLC: tag browser, dashboards, operator panel, alarms. For the day an HMI panel dies. | iPhone, iPad, Android | Free; Pro $59.99 one-time unlocks writes and machine history | Released |
 
 Each product works on its own. LK On and LK Up together form one system: a stop on the machine becomes downtime on the right asset in LK Up, with what the machine saw attached (beta link).
