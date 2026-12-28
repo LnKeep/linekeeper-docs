@@ -62,7 +62,7 @@ Details: [How it works](docs/how-it-works.md).
 | Allen-Bradley SLC-500, MicroLogix (PCCC over Ethernet) | Yes | Yes |
 | Allen-Bradley PLC-5 | Experimental | Experimental |
 | Allen-Bradley Micro800 | Not listed | No |
-| PowerFlex drives | Read-only | No |
+| PowerFlex drives | Read-only | Read-only |
 | Siemens S7-300/400/1200/1500 (S7comm) | Yes | Yes |
 | Modbus TCP | Yes | Yes |
 | Modbus RTU (RS-485/RS-232) | Yes | No |

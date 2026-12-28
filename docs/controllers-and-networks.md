@@ -8,7 +8,7 @@
 | Allen-Bradley SLC-500, MicroLogix | PCCC over EtherNet/IP | Yes | Yes, reads; writes with Pro | Data files (N7, B3, T4…), optional tag map |
 | Allen-Bradley PLC-5 | PCCC | Experimental | Experimental | Data files |
 | Allen-Bradley Micro800 | | Not listed | No | |
-| PowerFlex drives | EtherNet/IP | Read only | No | |
+| PowerFlex drives | EtherNet/IP | Read only | Read only: 520-series (523, 525); 750-series, 70/700 and 4-class not verified on real drives yet | |
 | Kinetix drives | EtherNet/IP | Experimental, read only | No | |
 | Any CIP device | EtherNet/IP | Read only, from a tag map | No | Tag map |
 | Siemens S7-300/400/1200/1500 | S7comm | Yes | Yes | None in the protocol: memory scan, tag map or symbol export |

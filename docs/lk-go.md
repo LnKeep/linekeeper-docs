@@ -25,9 +25,12 @@ The idea: copy the operator screen while the HMI still works, and run the machin
 | Allen-Bradley CompactLogix, ControlLogix (Logix 5000) | EtherNet/IP |
 | Allen-Bradley SLC-500, MicroLogix, on Ethernet | PCCC over EtherNet/IP; the data files (N7, B3, T4…) are listed automatically |
 | Siemens S7-300/400, S7-1200/1500 | S7comm (S7-1200/1500 need PUT/GET enabled and non-optimized DBs) |
+| PowerFlex drives, read only | EtherNet/IP, straight to the drive: output frequency, current and voltages, and the fault in words |
 | Any Modbus TCP device (Schneider, AutomationDirect and Click PLCs, VFDs, energy meters, gateways) | Modbus TCP |
 
 PLC-5 is experimental. Micro800 is not supported by LK Go.
+
+The drive card is written for the PowerFlex 520-series (523, 525). The 750-series, 70/700 and 4-class cards are in the app but not verified on real drives yet; the 70/700 card shows raw values and no fault. LK Go never writes to a drive.
 
 ## Getting the phone on the network
 
