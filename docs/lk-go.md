@@ -23,10 +23,11 @@ The idea: copy the operator screen while the HMI still works, and run the machin
 | Controller | Protocol |
 |---|---|
 | Allen-Bradley CompactLogix, ControlLogix (Logix 5000) | EtherNet/IP |
+| Allen-Bradley SLC-500, MicroLogix, on Ethernet | PCCC over EtherNet/IP; the data files (N7, B3, T4…) are listed automatically |
 | Siemens S7-300/400, S7-1200/1500 | S7comm (S7-1200/1500 need PUT/GET enabled and non-optimized DBs) |
 | Any Modbus TCP device (Schneider, AutomationDirect and Click PLCs, VFDs, energy meters, gateways) | Modbus TCP |
 
-Not supported by LK Go: Micro800, SLC-500, PLC-5. (LK On reads SLC-500 and MicroLogix.)
+PLC-5 is experimental. Micro800 is not supported by LK Go.
 
 ## Getting the phone on the network
 
@@ -123,6 +124,6 @@ The same app on iPad and Android tablets, with more tiles and bigger buttons. Co
 
 - A temporary bridge, not a certified HMI and not a safety device. Never use it for safety functions.
 - Writes only on the local network, per tag, after the paid unlock, with a confirmation on every value.
-- S7-1200/1500 need PUT/GET and non-optimized DBs. Micro800, SLC-500 and PLC-5 are not supported.
+- S7-1200/1500 need PUT/GET and non-optimized DBs. PLC-5 is experimental, and Micro800 is not supported.
 - The HMI converter reads FactoryTalk View ME/SE exports and tag CSVs only; graphics and alarm logic are not carried over, and a compiled `.mer` alone is not enough.
 - Machine history lives on the phone and records only while connected.

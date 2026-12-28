@@ -11,7 +11,7 @@ Status words used across these docs:
 
 | Product | Version | Date |
 |---|---|---|
-| LK On | 1.50.1 | 23 November 2026 |
+| LK On | 1.51.0 | 10 December 2026 |
 | LK Up (Mac) | 0.24.0 | 27 December 2026 |
 | LK Up (Windows) | 0.23.1 | 22 November 2026 |
 | LK Up (Linux) | 0.24.0 | 27 December 2026 |

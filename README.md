@@ -57,8 +57,8 @@ Details: [How it works](docs/how-it-works.md).
 | Controller | LK On | LK Go |
 |---|---|---|
 | Allen-Bradley ControlLogix, CompactLogix (EtherNet/IP) | Yes, tag names, UDTs and arrays read from the controller | Yes, same |
-| Allen-Bradley SLC-500, MicroLogix (PCCC) | Yes | No |
-| Allen-Bradley PLC-5 | Experimental | No |
+| Allen-Bradley SLC-500, MicroLogix (PCCC over Ethernet) | Yes | Yes |
+| Allen-Bradley PLC-5 | Experimental | Experimental |
 | Allen-Bradley Micro800 | Not listed | No |
 | PowerFlex drives | Read-only | No |
 | Siemens S7-300/400/1200/1500 (S7comm) | Yes | Yes |

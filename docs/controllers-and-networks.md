@@ -5,8 +5,8 @@
 | Controller | Protocol | LK On | LK Go | Tag names |
 |---|---|---|---|---|
 | Allen-Bradley ControlLogix, CompactLogix | EtherNet/IP (CIP) | Yes, reads and writes | Yes, reads; writes with Pro | From the controller, including UDTs, arrays, timers, counters and I/O modules |
-| Allen-Bradley SLC-500, MicroLogix | PCCC over EtherNet/IP | Yes | No | Data files (N7, B3, T4…), optional tag map |
-| Allen-Bradley PLC-5 | PCCC | Experimental | No | Data files |
+| Allen-Bradley SLC-500, MicroLogix | PCCC over EtherNet/IP | Yes | Yes, reads; writes with Pro | Data files (N7, B3, T4…), optional tag map |
+| Allen-Bradley PLC-5 | PCCC | Experimental | Experimental | Data files |
 | Allen-Bradley Micro800 | | Not listed | No | |
 | PowerFlex drives | EtherNet/IP | Read only | No | |
 | Kinetix drives | EtherNet/IP | Experimental, read only | No | |

@@ -32,7 +32,7 @@ LK On holds a profile per machine, builds each from your project files and gives
 No. A saved copy restores in minutes; without one, it's about an hour of work. On Allen-Bradley Logix the controller hands over its whole tag list, so you can search by name. If you have the panel's project export, the free [HMI converter](https://lnkeep.tech/hmi-converter.html) brings the controls back with their tag names.
 
 **Which PLCs does it support?**
-Allen-Bradley CompactLogix and ControlLogix (EtherNet/IP), Siemens S7-300/400/1200/1500 (S7comm), and any Modbus TCP device. Not Micro800, SLC-500 or PLC-5.
+Allen-Bradley CompactLogix and ControlLogix (EtherNet/IP), SLC-500 and MicroLogix on Ethernet (PCCC), Siemens S7-300/400/1200/1500 (S7comm), and any Modbus TCP device. PLC-5 is experimental. Not Micro800.
 
 **My S7-1200/1500 refuses to connect.**
 Almost always one of two factory defaults: PUT/GET is disabled, or the data blocks have optimized access. The app shows the exact TIA Portal steps for each.
