@@ -2,6 +2,8 @@
 
 A 7″ or 10″ industrial touchscreen that plugs into the machine's network. It reads the controller, its drives and its own sensors, keeps everything about the machine in one place, and tells people in plain words what the machine is doing, what stopped and where to look first. It can also be the operator panel, or stand in for one that died.
 
+It helps a mechanic with two things: fixing the stop, and understanding how the machine got there, so the same stop can be kept from coming back. See [Findings](#findings) and [Replay](#replay) (both beta).
+
 Everything runs on the device: no server, no cloud account, no license per feature.
 
 - Product page: [lnkeep.tech/on](https://lnkeep.tech/on)
@@ -116,6 +118,8 @@ Every time the machine stood still: when, how long, why. Periods from today up t
 ### Replay
 
 The minute before and the minute after a stop, played back like a video (1×, 4×, 16×, one change at a time). Shows the values that changed, a machine map lit by what moved, small charts, and **Show on the ladder**, which freezes the ladder as it stood at that instant. Only what was recorded; nothing is filled in between records. *Beta.*
+
+This is the part for understanding a stop, not only clearing it: a mechanic who was not there can watch how the machine got to it, step by step. It works for stops still in the event recording (about 7–10 days on a busy machine).
 
 ### Program
 

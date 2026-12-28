@@ -13,6 +13,8 @@ LineKeeper puts four things in one place, next to the machine:
 
 From these it works out what is wrong and says it in plain words to the operator, the mechanic and the manager. Then it keeps the stop and the repair on record.
 
+The mechanic can also play back the minute before the stop and see what changed (beta). The aim is to understand the problem, not only fix it, so the same stop can be kept from coming back.
+
 ## What runs where
 
 <img src="../images/architecture.svg" alt="How LK On, LK Up and LK Go fit together on the plant network">

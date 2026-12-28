@@ -6,6 +6,8 @@ LineKeeper makes machines tell people why they stopped.
 
 The controller (PLC) in every machine already knows what happened. LineKeeper reads it, keeps what it reports together with the PLC program, the wiring diagram (if there is one) and how the machine normally behaves, and says in plain words what stopped and where to look first. Every stop and every repair stays on record.
 
+It helps mechanics not only fix a problem but understand it: LK On also shows what changed in the minute before the stop (beta), so the same stop can be kept from coming back.
+
 LineKeeper is made by LineKeeper LLC, a small California company started by a field service technician. The starting point was a familiar situation: you arrive at a plant, the machine is down, and nobody can tell you what happened to it.
 
 Website: [lnkeep.tech](https://lnkeep.tech) (the old domain linekeeper.net redirects there).

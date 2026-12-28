@@ -8,6 +8,8 @@ What it does differently, and where it is still behind.
 
 **It explains, in plain words.** A finding names the rung, the part and where the part physically is ("Input 7 of the card in slot 1"). *Why is it off?* follows the ladder down to the input the logic is waiting for and tells a control problem from a mechanical one. A stop it can't explain stays "Cause not known" instead of a guess.
 
+**It helps you understand the problem, not only fix it.** An answer gets the machine running. Replay shows how it got to the stop: the minute before and the minute after, one change at a time, from what your own machine recorded. A mechanic who understands how a stop happened can work on keeping it from coming back. LK On does not promise that it won't. *Replay is beta.*
+
 **It reads the program without a license.** LK On shows the `.L5X` as live ladder; the free [L5X viewer](https://lnkeep.tech/l5x-viewer.html) reads it in a browser. No Studio 5000 seat is needed to see why an output is off.
 
 **It gets a machine running when the panel dies.** LK Go puts live values on a phone in about 15 minutes and, with Pro, start/stop buttons. LK On rebuilds the operator panel from the old project or the PLC program, and finds a tag when you press a button on the machine.
