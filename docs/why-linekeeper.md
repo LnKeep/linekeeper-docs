@@ -14,9 +14,9 @@ What it does differently, and where it is still behind.
 
 **It gets a machine running when the panel dies.** LK Go puts live values on a phone in about 15 minutes and, with Pro, start/stop buttons. LK On rebuilds the operator panel from the old project or the PLC program, and finds a tag when you press a button on the machine.
 
-**Nothing leaves the plant.** No cloud account, no telemetry, no vendor access. LK On runs on the device, LK Up on your PC, LK Go on the phone. Over the internet, the products only read.
+**Nothing leaves the plant.** No cloud account, no telemetry, no vendor access. LK On runs on the device, LK Up on your PC, LK Go on the phone. Over the internet, LK On only reads.
 
-**The PLC program is never modified.** Writing to the PLC is off until the plant's own qualified person unlocks it, tag by tag.
+**The PLC program is never modified.** LK On writes only to the tags the plant's own qualified person unlocked; LK Go writes only with Pro, and only the tags on your panel or dashboard.
 
 **Nothing per seat.** LK Up is free for every person in the plant. LK On and LK Go Pro are one-time prices with free updates.
 

@@ -40,7 +40,7 @@ There is also a **four-week pilot** on one problem machine, free during the pilo
 <img src="images/architecture.svg" alt="How LK On, LK Up and LK Go fit together on the plant network">
 
 - **No cloud.** LK On runs everything on the device. LK Up runs on a PC in your plant. LK Go talks from the phone straight to the controller. Internet is only used for optional alarm messages, optional remote viewing and software updates.
-- **The PLC program is never modified.** Diagnostics only read. Writing to the PLC is off until a qualified person at the plant unlocks it, tag by tag.
+- **The PLC program is never modified.** Diagnostics only read. LK On writes only to tags a qualified person at the plant unlocked; LK Go writes only with Pro, and only the tags on your panel or dashboard.
 - **Nothing per seat, per tag or per month.** One-time prices, free updates.
 
 Details: [How it works](docs/how-it-works.md).

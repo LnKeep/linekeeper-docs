@@ -10,7 +10,7 @@ If you're stuck, write through the [support page](https://lnkeep.tech/support.ht
 | An S7-1200/1500 refuses to connect | Enable PUT/GET in the CPU's protection settings and untick optimized block access on the DBs you read. The app shows the exact TIA Portal steps. |
 | A port answers but refuses data | The scan card says so and gives the fix. |
 | Modbus or S7 shows no tag names | These protocols carry none. Add addresses and name them. |
-| Buttons on the panel don't write | Writing needs Pro, and each tag must be unlocked. |
+| Buttons on the panel don't write | Writing needs Pro. |
 | LK On device isn't found | LK Go looks over mDNS, then checks port 5000 on the phone's own subnet. A device on another subnet must be added by address. |
 
 ## LK On

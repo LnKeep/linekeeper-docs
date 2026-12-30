@@ -20,7 +20,7 @@ Pick the section that matches your day.
 4. **Scan the network.** One scan finds EtherNet/IP, S7 and Modbus devices on the subnet. Tap the controller to fill in the connection.
 5. **Find the values.** On Allen-Bradley Logix the tag list comes straight from the controller. On Siemens S7 and Modbus you add addresses and name them.
 6. **Build the operator panel:** start/stop buttons, jog, setpoints, lamps. If you have the old panel's FactoryTalk View export or a tag CSV, the free [HMI project converter](https://lnkeep.tech/hmi-converter.html) turns it into an LK Go screen in the browser.
-7. **Writing to the PLC needs Pro** ($59.99, one-time). Each tag is unlocked separately and every write is confirmed and logged.
+7. **Writing to the PLC needs Pro** ($59.99, one-time). Setpoints and switches ask for confirmation; panel buttons act on the press.
 
 Live values on the phone take about 15 minutes. A full operator screen takes minutes if a copy was saved in advance, and about an hour of work without one.
 

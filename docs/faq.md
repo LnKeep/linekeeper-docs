@@ -12,7 +12,7 @@ Start with LK Up: it's free, and work orders and repair history pay off on day o
 No. LK On runs on the device, LK Up on your PC, LK Go talks straight to the controller. Internet is only used for optional alarm messages, optional remote viewing and software updates. An optional online server is in development; nothing on the plant network will depend on it.
 
 **Does it change the PLC program?**
-No. The products read. Writing values is off until the plant's own qualified person unlocks specific tags.
+No. The products read. LK On writes only to tags the plant's own qualified person unlocked; LK Go writes only with Pro, and only the tags on your panel or dashboard.
 
 **Is it a certified HMI or a safety device?**
 No to both. LK On and LK Go are a temporary bridge and a diagnostics tool. The PLC's safety program, lockout/tagout and guards stay in charge. Never use them for safety functions.

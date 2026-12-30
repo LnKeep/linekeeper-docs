@@ -75,10 +75,10 @@ Large start/stop pulse buttons, hold-to-run jog, latching switches, setpoints an
 ### Guarded writes (Pro)
 
 - Values are checked against the point's type and limits.
-- Switches ask for confirmation.
+- Setpoints and switches ask for confirmation. Start, stop and jog buttons act at once, like on a real panel.
 - Hold-to-run buttons release the moment the app loses focus.
 - The first write shows a one-time responsibility notice.
-- Every write is unlocked per tag and logged (who, when, which value).
+- Only the tags you put on a panel or dashboard can be written; the app lists the writes of the session: when, which tag, which value.
 
 The free app cannot write at all.
 
@@ -126,7 +126,7 @@ The same app on iPad and Android tablets, with more tiles and bigger buttons. Co
 ## Honest limits
 
 - A temporary bridge, not a certified HMI and not a safety device. Never use it for safety functions.
-- Writes only on the local network, per tag, after the paid unlock, with a confirmation on every value.
+- Writes only after the paid unlock, and only the tags you put on a panel or dashboard. Panel buttons act on the press; setpoints and switches ask for confirmation. The app does not check which network the phone is on: if your own VPN brings it into the machine network, it can write there too.
 - S7-1200/1500 need PUT/GET and non-optimized DBs. PLC-5 is experimental, and Micro800 is not supported.
 - The HMI converter reads FactoryTalk View ME/SE exports and tag CSVs only; graphics and alarm logic are not carried over, and a compiled `.mer` alone is not enough.
 - Machine history lives on the phone and records only while connected.

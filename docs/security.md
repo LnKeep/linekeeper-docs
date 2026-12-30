@@ -22,14 +22,14 @@ No product opens a port to the internet, and there is no vendor access.
 
 ## Writing to the PLC
 
-- **Over the internet the products read and never write.** This is fixed in the software, not a setting. LK On refuses every write and alarm acknowledgment over a VPN or proxy with a logged 403.
+- **Over the internet LK On reads and never writes.** This is fixed in the software, not a setting. It refuses every write and alarm acknowledgment over a VPN or proxy with a logged 403.
 - **The PLC program is never modified.** Diagnostics only read.
-- **Writes are unlocked per tag** by the plant's own qualified person, confirmed, and checked against limits.
+- **On LK On, writes are unlocked per tag** by the plant's own qualified person, confirmed, and checked against limits.
 - On the plant network, a write from a phone or browser to LK On needs the physical **LOCAL/REMOTE key** at the device. A broken wire reads LOCAL. No key assigned means no remote control.
 - Motion is hold-to-run with a lease and a heartbeat; a lost connection writes zero.
-- Tags with "safety" in the name are blocked. This is a naming heuristic, not a safety function.
+- LK On blocks tags with "safety" in the name; LK Go does not. This is a naming heuristic, not a safety function.
 - Every write goes in the audit log (last 20,000 entries on LK On).
-- **LK Go** without LK On writes only on the local network, after the paid unlock.
+- **LK Go** without LK On talks to the controller over whatever network the phone is on, and has no connection through us. After the paid unlock it writes the tags you put on a panel or dashboard. If your own VPN brings the phone into the machine network, it can write there too, so decide who gets that VPN.
 - **LK Up** controls nothing on the machine.
 
 ## Sign-in

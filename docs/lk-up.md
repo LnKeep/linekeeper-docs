@@ -19,7 +19,7 @@ LK Up records maintenance work. It controls nothing on the machine.
 
 | Where | What |
 |---|---|
-| Mac (server) | macOS 14 or later, Apple silicon or Intel. Signed with an Apple Developer ID and notarized. Not in the Mac App Store. |
+| Mac (server) | macOS 14 or later, Apple silicon or Intel. Signed with an Apple Developer ID and notarized. Also on the [Mac App Store](https://apps.apple.com/us/app/linekeeper-up-server/id6818917764) as LineKeeper Up Server (server 0.23.1 inside, Apple silicon only). |
 | Windows (server) | Windows 10 or 11 64-bit, or Windows Server 2016 or later. Code-signed by LineKeeper LLC. Installs the server as a Windows service and the LineKeeper Up Assistant in the tray. |
 | iPhone, iPad | [LineKeeper Up on the App Store](https://apps.apple.com/us/app/linekeeper-up/id6815968506) |
 | Android | [LineKeeper Up on Google Play](https://play.google.com/store/apps/details?id=net.linekeeper.up), or the web app added to the home screen |
