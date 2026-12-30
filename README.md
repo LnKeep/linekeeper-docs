@@ -2,7 +2,7 @@
 
 # LineKeeper
 
-LineKeeper makes machines tell people why they stopped.
+LineKeeper explains how your machine works, shows where it gets stuck, and keeps repairs, parts and every stop on record, inside your plant.
 
 The controller (PLC) in every machine already knows what happened. LineKeeper reads it, keeps what it reports together with the PLC program, the wiring diagram (if there is one) and how the machine normally behaves, and says in plain words what stopped and where to look first. Every stop and every repair stays on record.
 
@@ -22,7 +22,7 @@ Website: [lnkeep.tech](https://lnkeep.tech) (the old domain linekeeper.net redir
 |---|---|---|---|---|
 | **LK On** (LineKeeper On) | A 7″ or 10″ industrial touchscreen on the machine network. Reads the controller, records history, works as the operator panel or stands in for a dead one, and explains stops in plain words. | The device itself | 7″ $900, 10″ $1,200, one-time | Preorder. Operator panel, live ladder, history, dashboards and alarms are released. Diagnostics ("the supervisor") are beta. |
 | **LK Up** (LineKeeper Up) | Free maintenance software (CMMS): work orders, preventive maintenance, assets, spare parts, purchasing, requests by QR code, downtime and reliability reports. | Your own Mac, Windows or Linux PC (server), plus iPhone, Android and browser apps | Free, no per-seat pricing | Released |
-| **LK Go** (LineKeeper Go) | Free phone and tablet app that talks straight to the PLC: tag browser, dashboards, operator panel, alarms. For the day an HMI panel dies. | iPhone, iPad, Android | Free; Pro $59.99 one-time unlocks writes and machine history | Released |
+| **LK Go** (LineKeeper Go) | Phone and tablet app that talks straight to the PLC: tag browser, dashboards, operator panel, alarms. Live values are free; with Pro it stands in for a dead panel. | iPhone, iPad, Android | Free; Pro $59.99 one-time unlocks writes and machine history | Released |
 
 Each product works on its own. LK On and LK Up together form one system: a stop on the machine becomes downtime on the right asset in LK Up, with what the machine saw attached (beta link).
 

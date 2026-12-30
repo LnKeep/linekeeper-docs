@@ -3,7 +3,7 @@
 ## General
 
 **What does LineKeeper make?**
-A system that tells you why a machine stopped and keeps every repair on record. LK On is an industrial touchscreen on the machine that reads the controller and says in plain words what is going on. LK Up is free maintenance software on your own PC. LK Go is a free phone app that runs a machine from the phone the day its panel dies.
+A system that explains how a machine works, shows where it gets stuck, and keeps repairs, parts and every stop on record. LK On is an industrial touchscreen on the machine that reads the controller and says in plain words what is going on. LK Up is free maintenance software on your own PC. LK Go is a phone app: live values are free, and with Pro ($59.99 once) it stands in for a dead panel.
 
 **Which one do I need?**
 Start with LK Up: it's free, and work orders and repair history pay off on day one. Add LK On to the machines whose stops cost the most. If a panel is dead today, LK Go. Each works on its own.

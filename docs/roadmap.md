@@ -34,6 +34,9 @@ Status words used across these docs:
 
 - **Optional online LK Up server**, hosted by LineKeeper: an off-site copy, the main server for a plant with no PC, or a way to try before installing. Encryption, key custody, host and terms are not decided; they will be published on the [security page](https://lnkeep.tech/security.html#online) before any customer data goes there.
 - **An optional online server with AI and advanced analytics.** In development. Nothing on the plant network will depend on it.
+- **Reading an electrical drawing for you with AI**, for a price per machine. Today you can do it with your own AI and [our free prompt](https://lnkeep.tech/wiring-table) (beta).
+- **Finding a supplier and ordering parts** from the parts list.
+- **All machines and plants on one online screen.**
 - **A remote programmer's own VPN session to the PLC through LK On**, with the operator's consent or the physical key. Does not exist yet.
 - **More HMI import formats** (View Designer, FactoryTalk Optix, TIA Portal / WinCC, Weintek). Not read yet.
 - **CAN FD** on LK On. The port is detected, not used yet.
