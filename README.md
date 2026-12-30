@@ -10,6 +10,8 @@ It helps mechanics not only fix a problem but understand it: LK On also shows wh
 
 LineKeeper is made by LineKeeper LLC, a small California company started by a field service technician. The starting point was a familiar situation: you arrive at a plant, the machine is down, and nobody can tell you what happened to it.
 
+LineKeeper already has customers, and the products keep being developed. What came out lately, what is in beta and what is in development: [Status and roadmap](docs/roadmap.md).
+
 Website: [lnkeep.tech](https://lnkeep.tech) (the old domain linekeeper.net redirects there).
 
 > This repository holds documentation. The source code of LK Go and LK Up is open under the Apache License 2.0: [lk-go](https://github.com/LnKeep/lk-go) and [lk-up](https://github.com/LnKeep/lk-up). LK On is closed source.
@@ -85,7 +87,7 @@ S7-1200/1500 need PUT/GET enabled and non-optimized data blocks. That is a CPU a
 | [Why LineKeeper](docs/why-linekeeper.md) | What it does differently, and what it does not do |
 | [FAQ](docs/faq.md) | Common questions |
 | [Troubleshooting](docs/troubleshooting.md) | Symptom, check, fix for each product |
-| [Roadmap](docs/roadmap.md) | What is in development and what is not promised |
+| [Status and roadmap](docs/roadmap.md) | Recent releases, what is in beta, what is in development and what is only being considered |
 
 The full manuals live on the website: [LK On manual](https://lnkeep.tech/user-guide.html), [LK Up manual](https://lnkeep.tech/up/manual).
 

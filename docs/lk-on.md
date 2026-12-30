@@ -31,7 +31,7 @@ Both models:
 
 - Quad-core 64-bit ARM, 8 GB RAM, 32 GB eMMC, Wi-Fi and Bluetooth, fanless.
 - IP65 front when panel-mounted (the rear is not rated; ratings are the enclosure maker's). VESA or panel mount.
-- Rear terminals: 2× RS-232, 2× RS-485, four isolated inputs, four isolated outputs, CAN FD (detected, not used yet). The terminals were checked on reference hardware on the bench, not yet on a customer's machine.
+- Rear terminals: 2× RS-232, 2× RS-485, four isolated inputs, four isolated outputs, CAN FD (detected, not used yet). The terminals were checked on reference hardware on the bench, not yet in the field.
 - In the box: the device with software, DC power supply, mounting bracket, Ethernet cable, one-page recovery guide.
 
 Both models run the same software.
@@ -209,7 +209,7 @@ More in [Security and data](security.md).
 
 ## Works with
 
-- **LK Up** (beta link): stops become downtime, run hours become meters, *Call maintenance* and repeated findings become requests. Needs LK Up 0.20+ and LK On 1.41+. See [How it works](how-it-works.md#how-lk-on-and-lk-up-work-together-beta).
+- **LK Up** (beta link): stops become downtime, run hours become meters, *Call maintenance* and repeated findings become requests, and the machine's record from LK Up shows on the device. Needs LK Up 0.20+ and LK On 1.41+. See [How it works](how-it-works.md#how-lk-on-and-lk-up-work-together-beta).
 - **LK Go:** finds LK On devices on the network and copies dashboards and operator panels both ways.
 
 ---

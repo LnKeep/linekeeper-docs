@@ -74,13 +74,14 @@ Before applying it, the device compares it with the program by position and says
 
 <img src="../images/stop-to-repair.svg" alt="From a stop on the machine to a closed repair in LK Up">
 
-The link is one-way: the device only sends, LK Up never sends commands to the device.
+LK Up never sends commands to the device. The device sends what the machine did, and reads the machine's record back:
 
 - **Stops** become downtime on the right asset, marked "From the device", with the alarm as the cause and what the machine saw.
 - **Run hours and cycles** arrive as meters, so preventive maintenance can follow real running time.
 - **Call maintenance** on the device's panel raises a request every technician sees on the phone, with the alarm and the device's latest findings attached.
 - **Findings** the device keeps seeing become requests, and close when they stop.
 - The **PLC program and HMI export** appear as documents on the asset.
+- **The machine's record comes back:** the mechanic sees open work orders, past repairs, planned maintenance and parts used on the LK On screen, with no names of people and no costs. Needs LK Up 0.23 and LK On 1.50 or later.
 
 Needs LK Up 0.20 or later and LK On 1.41 or later. You connect a device to an asset by scanning a QR code in the LK Up app.
 
