@@ -5,9 +5,6 @@
 **What does LineKeeper make?**
 A system that explains how a machine works, shows where it gets stuck, and keeps repairs, parts and every stop on record. LK On is an industrial touchscreen on the machine that reads the controller and says in plain words what is going on. LK Up is free maintenance software on your own PC. LK Go is a phone app: live values are free, and with Pro ($59.99 once) it stands in for a dead panel.
 
-**Does LineKeeper already have customers?**
-Yes, LineKeeper already has customers, and we keep developing it. The latest releases, what is in beta and what is in development are on the [status page](roadmap.md).
-
 **What are you working on next?**
 In development, not available yet: reading an electrical drawing for you with AI, a wiring sheet you fill in by hand, finding a supplier and ordering parts from the parts list, and an optional online server with AI and analytics for all your machines and plants. We give no dates.
 
